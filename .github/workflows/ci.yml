@@ -29,7 +29,7 @@ jobs:
       - run: npm ci
       - name: Type check
         run: npm run typecheck
-      # vitest.config.ts supplies a dummy ADAPTION_API_KEY; no secrets are used.
+      # vitest.config.mjs supplies a dummy ADAPTION_API_KEY; no secrets are used.
       - name: Unit and API tests
         run: npm test
       - name: Build
